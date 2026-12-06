@@ -1,28 +1,28 @@
 # Dark Mode Everywhere
 
-Расширение для браузеров на базе Chromium (Brave, Chrome, Edge, Opera, Vivaldi), которое делает светлые сайты тёмными.
+A browser extension for Chromium-based browsers (Brave, Chrome, Edge, Opera, Vivaldi) that turns light websites dark.
 
-## Возможности
+## Features
 
-- Автоматически затемняет сайты со светлым фоном; уже тёмные сайты не трогает.
-- Следует системной теме macOS / Windows (переключатель «Как в системе»).
-- Изображения, видео и фоновые картинки сохраняют исходные цвета.
-- Настройка для каждого сайта: **Авто**, **Всегда тёмный**, **Не менять**.
-- Глобальное включение/выключение. Настройки синхронизируются через аккаунт браузера.
+- Automatically darkens websites with a light background; already-dark sites are left untouched.
+- Follows the macOS / Windows system theme ("Follow system theme" toggle).
+- Images, videos and background pictures keep their original colors.
+- Per-site setting: **Auto**, **Always dark**, **Never**.
+- Global on/off switch. Settings sync through your browser account.
 
-## Установка
+## Installation
 
-1. Скачайте репозиторий (`Code → Download ZIP`) и распакуйте, или `git clone`.
-2. Откройте `brave://extensions` (или `chrome://extensions`).
-3. Включите **Режим разработчика**.
-4. Нажмите **Загрузить распакованное** и выберите папку проекта.
+1. Download the repository (`Code → Download ZIP`) and unzip it, or `git clone` it.
+2. Open `brave://extensions` (or `chrome://extensions`).
+3. Enable **Developer mode**.
+4. Click **Load unpacked** and select the project folder.
 
-> В Brave для режима «Как в системе» в `brave://settings/appearance` должна быть выбрана тема «Как в системе».
+> In Brave, for "Follow system theme" to work, set the theme to "Same as device" in `brave://settings/appearance`.
 
-## Как это работает
+## How it works
 
-Страница инвертируется CSS-фильтром `invert(1) hue-rotate(180deg)`, а медиа-элементы инвертируются обратно, чтобы сохранить исходные цвета.
+The page is inverted with the CSS filter `invert(1) hue-rotate(180deg)`, and media elements are inverted back so they keep their original colors.
 
-## Лицензия
+## License
 
 [MIT](LICENSE)

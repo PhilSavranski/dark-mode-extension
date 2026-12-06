@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <style>
   body{font:14px system-ui,sans-serif;background:#1e1f22;color:#e6e6e6;margin:0;padding:14px;width:260px}
   h1{font-size:15px;margin:0 0 12px}
@@ -15,16 +15,16 @@
 </style></head>
 <body>
   <h1>🌙 Dark Mode</h1>
-  <div class="row"><span>Включено везде</span>
+  <div class="row"><span>Enabled everywhere</span>
     <label class="sw"><input type="checkbox" id="enabled"><span class="sl"></span></label></div>
-  <div class="row"><span>Как в системе (macOS)</span>
+  <div class="row"><span>Follow system theme</span>
     <label class="sw"><input type="checkbox" id="followSystem"><span class="sl"></span></label></div>
   <div class="host" id="host"></div>
-  <div class="row"><span>Этот сайт</span>
+  <div class="row"><span>This site</span>
     <select id="site">
-      <option value="auto">Авто (тёмный для светлых)</option>
-      <option value="on">Всегда тёмный</option>
-      <option value="off">Не менять (оригинал)</option>
+      <option value="auto">Auto (darken light sites)</option>
+      <option value="on">Always dark</option>
+      <option value="off">Never (original colors)</option>
     </select></div>
   <script src="popup.js"></script>
 </body></html>

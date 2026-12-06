@@ -3,7 +3,7 @@ const $ = (id) => document.getElementById(id);
 chrome.tabs.query({ active: true, currentWindow: true }, ([tab]) => {
   let host = "";
   try { host = new URL(tab.url).hostname; } catch {}
-  $("host").textContent = host || "(недоступно на этой странице)";
+  $("host").textContent = host || "(not available on this page)";
   $("site").disabled = !host;
 
   chrome.storage.sync.get({ enabled: true, followSystem: true, sites: {} }, (s) => {

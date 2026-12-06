@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Dark Mode Everywhere",
   "version": "1.0.0",
-  "description": "Делает светлые сайты тёмными. Можно отключить глобально или для конкретного сайта.",
+  "description": "Turns light websites dark. Can be disabled globally or per site.",
   "permissions": ["storage", "tabs"],
   "action": { "default_popup": "popup.html", "default_title": "Dark Mode" },
   "content_scripts": [{
